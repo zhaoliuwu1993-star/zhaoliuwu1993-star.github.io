@@ -28,7 +28,7 @@ button, input, textarea { font: inherit; }
   position: fixed;
   inset: 0;
   z-index: -3;
-  background: #bdbdbd url("assets/rain-window.webp") center 38% / cover no-repeat;
+  background: #bdbdbd url("rain-window.webp") center 38% / cover no-repeat;
   transform: scale(1.015);
 }
 
